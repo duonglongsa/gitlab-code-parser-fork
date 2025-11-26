@@ -1,0 +1,15 @@
+[package]
+name = "parser-c-bindings"
+version = "0.21.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
+chunker = { path = "../chunker" }
+tokenizers =  { workspace = true }
+
+[build-dependencies]
+cbindgen = { workspace = true }

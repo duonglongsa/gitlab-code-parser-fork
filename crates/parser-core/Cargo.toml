@@ -1,0 +1,33 @@
+[package]
+name = "parser-core"
+version = "0.21.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+ast-grep-core = { workspace = true }
+ast-grep-config = { workspace = true }
+ast-grep-language = { workspace = true }
+ruby-prism = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+once_cell = { workspace = true }
+tracing = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+paste = { workspace = true }
+rustc-hash = { workspace = true }
+smallvec = { workspace = true }
+rust-lapper = { workspace = true }
+mimalloc = { workspace = true }
+swc_common = { workspace = true }
+swc_ecma_parser = { workspace = true }
+swc_ecma_ast = { workspace = true }
+swc_ecma_visit = { workspace = true }
+swc_ecma_transforms_base = { workspace = true }
+internment = { workspace = true, features = ["arc"] }
+
+[dev-dependencies]
+tempfile = { workspace = true }
